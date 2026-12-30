@@ -1,0 +1,16 @@
+{
+  "name": "background-removal-client",
+  "version": "1.0.0",
+  "description": "Keeps code written for the remove.bg npm package working after December 1, 2026. Same functions, your choice of service: API4AI, Cutmatte, Photoroom, ShortPixel or rembg on your own machine.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test test/client.test.js" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/flintglade-tools/background-removal-client.git" },
+  "homepage": "https://flintglade.com/background-removal/",
+  "bugs": { "url": "https://github.com/flintglade-tools/background-removal-client/issues" },
+  "keywords": ["remove.bg", "background removal", "remove background", "transparent background", "rembg", "image processing"],
+  "author": "Flintglade",
+  "license": "MIT"
+}
