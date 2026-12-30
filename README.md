@@ -12,6 +12,8 @@ It works with Node 18 and later and installs nothing else.
    npm install remove.bg@github:flintglade-tools/background-removal-client
    ```
 
+   npm 12 refuses packages from GitHub until you allow them. Put `allow-git=root` in your project's `.npmrc` first.
+
 2. Choose a service from the table below and get its key. [Prices, free allowances and where to sign up](https://flintglade.com/background-removal/).
 
 3. Set the service in the environment, and put the new key where your remove.bg key was.
