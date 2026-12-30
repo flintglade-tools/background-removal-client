@@ -1,6 +1,6 @@
 # background-removal-client
 
-Keeps code written for the [`remove.bg`](https://www.npmjs.com/package/remove.bg) npm package working. Since December 1, 2026, remove.bg answers its self-service keys with `API Key invalid` (`auth_failed`). This package has the same three functions and results, and sends your pictures to the service you choose.
+Keeps code written for the [`remove.bg`](https://www.npmjs.com/package/remove.bg) npm package working. remove.bg closed its self-service API on December 1, 2026. Its address still answers, with `API Key invalid` (`auth_failed`) for a key it doesn't accept. This package has the same three functions and results, and sends your pictures to the service you choose.
 
 It works with Node 18 and later and installs nothing else.
 
